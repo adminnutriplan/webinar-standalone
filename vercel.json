@@ -1,3 +1,25 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/webinar",
+      "destination": "/layanan#pelatihan",
+      "permanent": false
+    },
+    {
+      "source": "/workshop-haccp",
+      "destination": "/layanan#pelatihan",
+      "permanent": false
+    },
+    {
+      "source": "/record_webinar",
+      "destination": "/layanan#pelatihan",
+      "permanent": false
+    },
+    {
+      "source": "/countdown_webinar",
+      "destination": "/layanan#pelatihan",
+      "permanent": false
+    }
+  ]
 }
